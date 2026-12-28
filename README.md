@@ -1,38 +1,56 @@
 <img src="./assets/orbit.svg" width="100%" alt="João Filipe Silva · Cybersecurity and Networking Student">
 
-<p align="center">
-  <a href="https://linkedin.com/in/joaofilipesilvawty"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
-  <a href="mailto:joaofilipesilvawty.work@gmail.com"><strong>Email</strong></a> &nbsp; · &nbsp;
-  <a href="https://instagram.com/_.cyb9_joaof_swty._"><strong>Instagram</strong></a>
-</p>
+# 💫 About Me:
+👋 Hi, I’m **João Filipe Silva**  
+💻 *Cybersecurity Developer | Ethical Hacker | Purple Team | Oracle SQL*  
 
-I’m **João Filipe Silva**, a cybersecurity and networking student. I build Python tools to understand what happens on a network and use Oracle SQL to explore how teams track security risks.
+🔐 I’m passionate about **programming, automation, and system protection.**  
+🐍 Experienced in **Python**, ⚙️ **Bash**, 💠 **PowerShell**, and 🧩 **Oracle databases.**  
+💜 I love creating tools and scripts to enhance **network and application security.**  
+🛠️ My work focuses on **automation, vulnerability assessment**, and **secure software development**, combining **creativity** with **technical precision.**  
+🚀 Here you’ll find some of my **projects, experiments, and learning progress** in **ethical hacking** and **cyber defense.**  
+🌍 Always curious about **new technologies and challenges in cybersecurity.**
 
-## Selected projects
+---
 
-### [CYBERPHY ↗](https://github.com/joaofilipesilvawty/CYBERPHY)
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/joaofilipesilvawty)
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_.cyb9_joaof_swty._)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:joaofilipesilvawty.work@gmail.com)
 
-I built **CYBERPHY** for my final cybersecurity project at Tokio School. It brings packet capture, PCAP export and scan history into one terminal interface. I can revisit an earlier scan and compare it with the traffic I captured in my lab.
+---
 
-`Python`  `Network analysis`  `PCAP`
+### 🧰 Tech Stack
 
-### [RiskPilot ↗](https://github.com/joaofilipesilvawty/RISKPILOT)
+#### 💻 Programming & Scripting
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white)
+![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white)
 
-I’m building **RiskPilot** to follow a security risk from the affected asset to the person responsible for addressing it. The plan is to connect likelihood and impact scores with controls, owners and deadlines.
+#### 🌐 Web Development & APIs
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
 
-`FastAPI`  `SQLAlchemy`  `Oracle Database`  `GRC`
+#### 🗄️ Databases
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
+![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white)
+![Memgraph](https://img.shields.io/badge/Memgraph-6DB33F?style=for-the-badge&logo=memgraph&logoColor=white)
+![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white)
 
-## Toolkit
+#### ⚙️ DevOps & Monitoring
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
+![Datadog](https://img.shields.io/badge/datadog-%23632CA6.svg?style=for-the-badge&logo=datadog&logoColor=white)
 
-| Area | Technologies |
-| :--- | :--- |
-| Scripting | **Python** · Bash · PowerShell · Ruby |
-| Web & APIs | FastAPI · Flask · Node.js · JavaScript · HTML · CSS |
-| Data | **Oracle SQL** · Elasticsearch · Redis · Memgraph · DynamoDB |
-| Infrastructure | Debian · Docker · GitHub Actions · Datadog |
+## 💰 You can help me by Donating
+[![BuyMeACoffee](https://img.shields.io/badge/Support%20My%20Work-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/_.joaof_swty_cyber._)
 
-## Compare notes
+---
 
-I’m especially interested in **purple teaming**. When you run a test in your lab, how do you check that the right alert fired? [Tell me about your setup](mailto:joaofilipesilvawty.work@gmail.com).
-
-[Buy me a coffee ↗](https://buymeacoffee.com/_.joaof_swty_cyber._)
+💬 *Created with passion for cybersecurity and development.*
