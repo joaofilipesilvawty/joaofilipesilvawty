@@ -1,4 +1,4 @@
-<img src="./assets/orbit.svg" width="100%" alt="João Filipe Silva · Cybersecurity and Networking Student">
+<img src="https://raw.githubusercontent.com/joaofilipesilvawty/joaofilipesilvawty/28d75347b2c5b72c77e911d497607789c562ef34/assets/orbit.svg" width="100%" alt="João Filipe Silva · Cybersecurity and Networking Student">
 
 # 💫 About Me:
 👋 Hi, I’m **João Filipe Silva**  
