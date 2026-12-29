@@ -1,8 +1,6 @@
 <img src="https://raw.githubusercontent.com/joaofilipesilvawty/joaofilipesilvawty/884206755b96a47a48c1ffff5522daabc2827fe3/assets/orbit.svg" width="100%" alt="João Filipe Silva · Cybersecurity and Networking Student">
 
-# 💫 About Me:
-👋 Hi, I’m **João Filipe Silva**  
-💻 *Cybersecurity Developer | Ethical Hacker | Purple Team | Oracle SQL*  
+# 💫 About Me: 
 
 🔐 I’m passionate about **programming, automation, and system protection.**  
 🐍 Experienced in **Python**, ⚙️ **Bash**, 💠 **PowerShell**, and 🧩 **Oracle databases.**  
